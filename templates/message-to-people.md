@@ -1,4 +1,4 @@
-# Message to people
+# Message to people whose data leaked (template)
 
 *Send it without delay. It covers the five points of Rule 7(1). Use words your customers use.*
 

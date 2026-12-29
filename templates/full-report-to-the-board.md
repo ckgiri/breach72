@@ -1,4 +1,4 @@
-# Full report to the Board
+# Full 72-hour data breach report to the Data Protection Board (template)
 
 *Due within 72 hours of becoming aware. It covers the six points of Rule 7(2)(b). Let a lawyer read it first.*
 

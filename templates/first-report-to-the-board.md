@@ -1,4 +1,4 @@
-# First report to the Board
+# First data breach report to the Data Protection Board (template)
 
 *Send it without delay. It covers Rule 7(2)(a). Write "not known yet" where you have no answer.*
 

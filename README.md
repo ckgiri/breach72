@@ -1,6 +1,6 @@
-# Breach72
+# Breach72: how to report a data breach in India
 
-Customer data leaked? Here is who you must tell in India, and how fast.
+Customer data leaked? Here is who you must tell in India, and how fast. It covers CERT-In and the DPDP Act, with templates to copy.
 
 | Tell | How fast | Since when |
 |---|---|---|
