@@ -20,7 +20,7 @@ The clock does not stop at night, on Sundays or on holidays.
 1. Write down the time you noticed it, and the time you knew personal data was involved.
 2. Stop the leak. Close the folder, change the password, take the computer offline.
 3. Keep the logs, emails and screenshots. You will need them later.
-4. Tell CERT-In: incident@cert-in.org.in or 1800-11-4949. A short report is fine if that is all you know.
+4. Tell CERT-In: incident@cert-in.org.in or 1800-11-4949. They have a [form](https://www.cert-in.org.in/PDF/certinirform.pdf). Send what you know now, and the rest later.
 5. Call your IT person and a lawyer.
 
 Then copy the [breach notes](templates/breach-notes.md) and write down everything you do, with the time.
@@ -107,16 +107,51 @@ Yes. The Rules on breaches have no exception for small businesses.
 The Rules have no exception for that. Say in your report that it was encrypted, and ask a lawyer.
 
 **Are there other rules?**
-There can be. Banks, insurers and listed companies have their own. If you have customers in Europe, look at the GDPR too.
+Yes, for some businesses. Banks, insurers and stock market firms have their own 6-hour rules, and customers in Europe bring in the GDPR. The links are [below](#if-you-are-a-bank-insurer-or-stock-market-firm).
 
 **A company leaked my data. What now?**
 Read [What is DPDP?](https://github.com/ckgiri/what-is-dpdp). It explains your rights.
 
-## Where this comes from
+## References
+
+### The law
 
 - [DPDP Rules, 2025](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf): see Rule 7. English starts on page 24.
+- [Corrections to the Rules](https://dpbi.gov.in/wp-content/uploads/2026/11/3c7ebbae0e5456f493f486e6845df86b.pdf), December 2025. Rule 7 did not change.
 - [DPDP Act, 2023](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf): see sections 2(u) and 8, and the fines at the end.
-- [CERT-In Directions, 2022](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf): the 6-hour rule. The list of incidents is in Annexure I.
+- [Start dates of the Act](https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf), the official notice.
+- [Government summary of the Act and Rules](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf), the easiest one to read.
+- [Reporting a data breach](https://dpbi.gov.in/reporting-data-breach/), general steps from the Data Protection Board.
+
+### The 6-hour rule
+
+- [CERT-In Directions, 2022](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf): the rule itself. The list of incidents is in Annexure I.
+- [CERT-In questions and answers](https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf): question 30 says you can send missing details later.
+- [CERT-In report form](https://www.cert-in.org.in/PDF/certinirform.pdf)
+
+### Explained by others
+
+These are not official, so check them against the law.
+
+- [Rule 7 explained](https://www.taxmann.com/post/blog/personal-data-breach-intimation-rule-7-dpdp), by Taxmann.
+- [Rule 7, text and meaning](https://www.dpdpa.com/dpdparules/rule7.html), by DPDPA.com.
+- [The CERT-In rule explained](https://trilegal.com/knowledge-repository/2022-cert-in-directions-on-reporting-cyber-incidents/), by the law firm Trilegal.
+
+### If you are a bank, insurer or stock market firm
+
+- [All three compared](https://atblegal.com/blog/india-sector-cyber-incident-reporting/), by ATB Legal.
+- [Banks: the RBI rules of July 2026](https://kpmg.com/in/en/insights/2026/09/rbis-technology-focused-master-directions-issued-on-31-july-2026.html), by KPMG.
+- [Insurers: the IRDAI rules](https://www.deloitte.com/in/en/services/consulting/services/risk-regulatory-forensic/irdai-tightens-cyber-net.html), by Deloitte.
+- [Stock market firms: reporting to SEBI](https://www.outlookmoney.com/invest/sebi-fire-format-cyber-incident-reporting-portal), by Outlook Money.
+
+### If you have customers in Europe
+
+- GDPR [Article 33](https://gdpr-info.eu/art-33-gdpr/) (telling the authority) and [Article 34](https://gdpr-info.eu/art-34-gdpr/) (telling people).
+- [Example breaches, and who to tell in each case](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-012021-examples-regarding-personal-data-breach_en), from the European Data Protection Board.
+
+### If ransomware locked your files
+
+- [No More Ransom](https://www.nomoreransom.org/) has free tools that can unlock some of them.
 
 I also keep a [DPDP checklist](https://github.com/ckgiri/dpdp-checklist) for businesses and a [list of DPDP links](https://github.com/ckgiri/awesome-dpdp).
 
