@@ -79,4 +79,4 @@ The names and addresses at the top are left out here.
 
 - They told customers on the first day, before they knew the reason.
 - They said which data was **not** in the files, because they had checked.
-- They noted every time, so the full report took hours and not days.
+- They noted every time, so the full report was quick to write.
